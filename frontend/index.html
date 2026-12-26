@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-IN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('srot-chain-theme');
+          var theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+        } catch (_) {
+          document.documentElement.dataset.theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+      })();
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="application-name" content="Srot Chain" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Srot Chain" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#2F6B3C" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="description" content="Srot Chain — farm-to-factory traceability for every handoff." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Srot Chain — Farm-to-Factory Traceability" />
+    <meta property="og:description" content="Srot Chain — farm-to-factory traceability for every handoff." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Srot Chain — Farm-to-Factory Traceability" />
+    <meta name="twitter:description" content="Srot Chain — farm-to-factory traceability for every handoff." />
+    <title>Srot Chain</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./pwa-icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <div id="connection-banner" class="connection-banner" role="status" aria-live="polite" hidden></div>
+    <main id="app"></main>
+    <div id="toast-root" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div id="modal-root"></div>
+    <noscript>
+      <main>
+        <h1>Srot Chain requires JavaScript</h1>
+        <p>Enable JavaScript in your browser to use the Srot Chain traceability app.</p>
+      </main>
+    </noscript>
+  </body>
+</html>

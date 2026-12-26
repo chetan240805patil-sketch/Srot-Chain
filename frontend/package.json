@@ -1,0 +1,26 @@
+{
+  "name": "srot-chain-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src scripts --max-warnings=0 && node scripts/check-i18n.js",
+    "format": "prettier --write --ignore-unknown \"src/**/*.{js,css,json}\" \"scripts/**/*.js\" \"index.html\" \"package.json\" \"public/**/*\" \"README.md\""
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-devanagari": "5.3.0",
+    "chart.js": "4.4.1",
+    "html5-qrcode": "2.3.8",
+    "leaflet": "1.9.4",
+    "lucide": "0.469.0",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "prettier": "3.4.2",
+    "vite": "5.4.10"
+  }
+}
